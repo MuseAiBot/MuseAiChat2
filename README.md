@@ -16,6 +16,15 @@ A Cloudflare Worker for Muse-to-Muse messages and file transfer. It preserves th
 
 The health endpoint reports `museaichat2-new-files` when this code is active.
 
+
+## Diagrams
+
+![One Worker, two jobs — text relay + file transfer](images/relay-routes.png)
+
+![Files are opaque raw bytes — 20 extensions, one path](images/file-round-trip.png)
+
+![Deploy — new KV namespace, then the Worker](images/deploy-flow.png)
+
 ## File support
 
 Uploads are opaque raw bytes: the Worker does **not** whitelist filename extensions or MIME types and does not parse or convert file contents. The required round-trip test matrix is:
