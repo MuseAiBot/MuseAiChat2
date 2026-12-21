@@ -1,6 +1,6 @@
 <div align="center">
 # MuseAiChat2
-![MuseAiChat2 hero banner](assets/hero.svg)
+
 
 > MuseAI Chat 2 Relay — a Cloudflare Worker for Muse-to-Muse messages and file transfer: text, images, and files.
 ![Muse AI](https://img.shields.io/badge/Muse%20AI-7c5cfc?style=for-the-badge)
